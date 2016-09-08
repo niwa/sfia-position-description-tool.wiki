@@ -7,7 +7,7 @@ The Skills Framework for the Information Age can be found at www.sfia-online.org
 
 ## What is NIWA?
 NIWA is the New Zealand National Institute of Water and Atmospheric Research.  A crown research institute (CRI). We have around 650 Scientists and Technologists working across Climate and Atmosphere, Marine and Freshwater Sciences.
-Find us at http://www.niwa.co.nz we do a lot more than the weather.  Although we do [weather](https://weather.niwa.co.nz) too. If you think you might like to join our team see our (careers site](https://careers.sciencenewzealand.org/).
+Find us at http://www.niwa.co.nz we do a lot more than the weather.  Although we do [weather](https://weather.niwa.co.nz) too. If you think you might like to join our team see our [careers site](https://careers.sciencenewzealand.org/).
 
 
 
